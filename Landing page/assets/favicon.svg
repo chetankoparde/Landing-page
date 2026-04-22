@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="TENAR favicon">
+  <circle cx="32" cy="32" r="30" fill="#0E1B35" stroke="#C9A45C" stroke-width="2" />
+  <path d="M14 28H50" stroke="#F5F2E8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M32 14L22 28H27L32 20L37 28H42L32 14Z" fill="#F5F2E8"/>
+  <path d="M32 33L22 38L24 48H40L42 38L32 33Z" fill="#F5F2E8"/>
+  <path d="M11 50H53" stroke="#F5F2E8" stroke-width="4" stroke-linecap="round"/>
+</svg>

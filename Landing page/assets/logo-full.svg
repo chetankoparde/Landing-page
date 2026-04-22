@@ -1,0 +1,17 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 120" role="img" aria-label="TENAR full logo">
+  <g transform="translate(0,0)">
+    <circle cx="60" cy="60" r="54" fill="#0E1B35" stroke="#C9A45C" stroke-width="2" />
+    <path d="M30 52H90" stroke="#F5F2E8" stroke-width="4" stroke-linecap="round"/>
+    <path d="M60 28L44 52H52L60 39L68 52H76L60 28Z" fill="#F5F2E8"/>
+    <path d="M59 36L82 76H76L57 44L59 36Z" fill="#F5F2E8"/>
+    <path d="M61 36L38 76H44L63 44L61 36Z" fill="#F5F2E8"/>
+    <rect x="28" y="54" width="8" height="6" rx="1" fill="#F5F2E8"/>
+    <rect x="84" y="54" width="8" height="6" rx="1" fill="#F5F2E8"/>
+    <path d="M32 60V69" stroke="#F5F2E8" stroke-width="2" stroke-linecap="round"/>
+    <rect x="26" y="69" width="12" height="7" rx="1" fill="#F5F2E8"/>
+    <path d="M60 60L50 66V76L60 82L70 76V66L60 60Z" fill="#F5F2E8"/>
+    <path d="M60 74L39 83L44 95H76L81 83L60 74Z" fill="#F5F2E8"/>
+    <path d="M24 98H96" stroke="#F5F2E8" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <text x="132" y="74" fill="#F5F2E8" font-size="56" font-family="Fraunces, Georgia, serif" font-weight="500" letter-spacing="1">TENAR</text>
+</svg>

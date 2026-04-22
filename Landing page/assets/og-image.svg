@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="TENAR OG image">
+  <rect width="1200" height="630" fill="#0A1628"/>
+  <g opacity="0.08">
+    <defs>
+      <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+        <circle cx="1" cy="1" r="1" fill="#F5F2E8"/>
+      </pattern>
+    </defs>
+    <rect width="1200" height="630" fill="url(#dots)"/>
+  </g>
+  <text x="120" y="240" fill="#F5F2E8" font-size="64" font-family="Fraunces, Georgia, serif">TENAR</text>
+  <text x="120" y="320" fill="#F5F2E8" font-size="46" font-family="Fraunces, Georgia, serif">India's export AI copilot</text>
+  <text x="120" y="380" fill="#8A9AB5" font-size="30" font-family="Inter Tight, Arial, sans-serif">for customs brokers</text>
+</svg>

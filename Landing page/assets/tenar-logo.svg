@@ -1,0 +1,16 @@
+﻿<svg width="220" height="220" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">TENAR Maritime Logo</title>
+  <desc id="desc">Stylized crane and cargo ship inside a circular badge.</desc>
+  <circle cx="110" cy="110" r="104" fill="#F4F7FB" stroke="#15355A" stroke-width="8"/>
+  <path d="M52 90H170" stroke="#15355A" stroke-width="9" stroke-linecap="round"/>
+  <path d="M110 44L78 90H92L110 62L128 90H142L110 44Z" fill="#15355A"/>
+  <path d="M108 57L157 138H144L103 71L108 57Z" fill="#15355A"/>
+  <path d="M112 57L63 138H76L117 71L112 57Z" fill="#15355A"/>
+  <rect x="48" y="92" width="16" height="13" rx="2" fill="#15355A"/>
+  <rect x="156" y="92" width="16" height="13" rx="2" fill="#15355A"/>
+  <path d="M56 106V121" stroke="#15355A" stroke-width="5" stroke-linecap="round"/>
+  <rect x="44" y="120" width="24" height="16" rx="3" fill="#15355A"/>
+  <path d="M110 104L92 115V136L110 147L128 136V115L110 104Z" fill="#15355A"/>
+  <path d="M110 134L68 152L77 174H143L152 152L110 134Z" fill="#15355A"/>
+  <path d="M39 178H181" stroke="#15355A" stroke-width="10" stroke-linecap="round"/>
+</svg>

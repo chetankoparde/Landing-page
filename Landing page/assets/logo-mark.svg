@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-label="TENAR mark">
+  <circle cx="110" cy="110" r="104" fill="#0E1B35" stroke="#C9A45C" stroke-width="4" />
+  <path d="M52 92H168" stroke="#F5F2E8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M110 46L82 92H95L110 67L125 92H138L110 46Z" fill="#F5F2E8"/>
+  <path d="M108 60L152 134H140L103 74L108 60Z" fill="#F5F2E8"/>
+  <path d="M112 60L68 134H80L117 74L112 60Z" fill="#F5F2E8"/>
+  <rect x="48" y="94" width="14" height="11" rx="2" fill="#F5F2E8"/>
+  <rect x="158" y="94" width="14" height="11" rx="2" fill="#F5F2E8"/>
+  <path d="M55 104V120" stroke="#F5F2E8" stroke-width="4" stroke-linecap="round"/>
+  <rect x="44" y="120" width="22" height="14" rx="2" fill="#F5F2E8"/>
+  <path d="M110 106L92 117V136L110 147L128 136V117L110 106Z" fill="#F5F2E8"/>
+  <path d="M110 134L71 150L80 172H140L149 150L110 134Z" fill="#F5F2E8"/>
+  <path d="M42 178H178" stroke="#F5F2E8" stroke-width="10" stroke-linecap="round"/>
+</svg>
